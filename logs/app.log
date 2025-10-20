@@ -1,0 +1,154 @@
+[2025-10-20 12:33:56] INFO: Task 3: Starting application
+[2025-10-20 12:33:58] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:33:58] INFO: ProductService: Getting all products
+[2025-10-20 12:33:58] INFO: Fetching all products
+[2025-10-20 12:33:58] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:33:58] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:33:58] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:33:58] INFO: ProductService: Getting product statistics
+[2025-10-20 12:33:58] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:33:58] INFO: Fetching all products
+[2025-10-20 12:33:58] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:33:58] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:33:58] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:33:58] INFO: Task 3: Application completed successfully
+[2025-10-20 12:35:10] INFO: Task 3: Starting application
+[2025-10-20 12:35:12] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:35:12] INFO: ProductService: Getting all products
+[2025-10-20 12:35:12] INFO: Fetching all products
+[2025-10-20 12:35:12] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:35:12] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:35:12] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:35:12] INFO: ProductService: Getting product statistics
+[2025-10-20 12:35:12] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:35:12] INFO: Fetching all products
+[2025-10-20 12:35:12] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:35:12] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:35:12] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:35:12] INFO: Task 3: Application completed successfully
+[2025-10-20 12:36:45] INFO: Task 3: Starting application
+[2025-10-20 12:36:47] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:36:47] INFO: ProductService: Getting all products
+[2025-10-20 12:36:47] INFO: Fetching all products
+[2025-10-20 12:36:47] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:36:47] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:36:47] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:36:47] INFO: ProductService: Getting product statistics
+[2025-10-20 12:36:47] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:36:47] INFO: Fetching all products
+[2025-10-20 12:36:47] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:36:47] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:36:47] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:36:48] INFO: Task 3: Application completed successfully
+[2025-10-20 12:36:48] INFO: Task 3: Starting application
+[2025-10-20 12:36:50] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:36:50] INFO: ProductService: Getting all products
+[2025-10-20 12:36:50] INFO: Fetching all products
+[2025-10-20 12:36:50] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:36:50] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:36:50] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:36:50] INFO: ProductService: Getting product statistics
+[2025-10-20 12:36:50] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:36:50] INFO: Fetching all products
+[2025-10-20 12:36:50] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:36:50] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:36:50] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:36:50] INFO: Task 3: Application completed successfully
+[2025-10-20 12:37:00] INFO: Task 3: Starting application
+[2025-10-20 12:37:02] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:37:02] INFO: ProductService: Getting all products
+[2025-10-20 12:37:02] INFO: Fetching all products
+[2025-10-20 12:37:02] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:02] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:02] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:37:02] INFO: ProductService: Getting product statistics
+[2025-10-20 12:37:02] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:37:02] INFO: Fetching all products
+[2025-10-20 12:37:02] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:02] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:02] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:37:02] INFO: Task 3: Application completed successfully
+[2025-10-20 12:37:08] INFO: Task 3: Starting application
+[2025-10-20 12:37:10] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:37:10] INFO: ProductService: Getting all products
+[2025-10-20 12:37:10] INFO: Fetching all products
+[2025-10-20 12:37:10] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:10] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:10] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:37:10] INFO: ProductService: Getting product statistics
+[2025-10-20 12:37:10] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:37:10] INFO: Fetching all products
+[2025-10-20 12:37:10] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:10] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:10] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:37:11] INFO: Task 3: Application completed successfully
+[2025-10-20 12:37:20] INFO: Task 3: Starting application
+[2025-10-20 12:37:22] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:37:22] INFO: ProductService: Getting all products
+[2025-10-20 12:37:22] INFO: Fetching all products
+[2025-10-20 12:37:22] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:22] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:22] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:37:22] INFO: ProductService: Getting product statistics
+[2025-10-20 12:37:22] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:37:22] INFO: Fetching all products
+[2025-10-20 12:37:22] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:37:22] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:37:22] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:37:22] INFO: Task 3: Application completed successfully
+[2025-10-20 12:39:24] INFO: Task 3: Starting application
+[2025-10-20 12:39:26] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:39:26] INFO: ProductService: Getting all products
+[2025-10-20 12:39:26] INFO: Fetching all products
+[2025-10-20 12:39:26] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:39:26] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:39:26] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:39:26] INFO: ProductService: Getting product statistics
+[2025-10-20 12:39:26] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:39:26] INFO: Fetching all products
+[2025-10-20 12:39:26] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:39:26] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:39:26] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:39:26] INFO: Task 3: Application completed successfully
+[2025-10-20 12:39:41] INFO: Task 3: Starting application
+[2025-10-20 12:39:43] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:39:43] INFO: ProductService: Getting all products
+[2025-10-20 12:39:43] INFO: Fetching all products
+[2025-10-20 12:39:43] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:39:43] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:39:43] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:39:43] INFO: ProductService: Getting product statistics
+[2025-10-20 12:39:43] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:39:43] INFO: Fetching all products
+[2025-10-20 12:39:43] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:39:43] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:39:43] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:39:43] INFO: Task 3: Application completed successfully
+[2025-10-20 12:40:10] INFO: Task 3: Starting application
+[2025-10-20 12:40:12] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:40:12] INFO: ProductService: Getting all products
+[2025-10-20 12:40:12] INFO: Fetching all products
+[2025-10-20 12:40:12] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:40:12] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:40:12] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:40:12] INFO: ProductService: Getting product statistics
+[2025-10-20 12:40:12] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:40:12] INFO: Fetching all products
+[2025-10-20 12:40:12] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:40:12] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:40:12] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:40:12] INFO: Task 3: Application completed successfully
+[2025-10-20 12:40:12] INFO: Task 3: Starting application
+[2025-10-20 12:40:14] INFO: Database connection established {"host":"localhost","database":"test_udt"}
+[2025-10-20 12:40:14] INFO: ProductService: Getting all products
+[2025-10-20 12:40:14] INFO: Fetching all products
+[2025-10-20 12:40:14] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:40:14] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:40:14] INFO: ProductService: Successfully retrieved products {"count":6}
+[2025-10-20 12:40:14] INFO: ProductService: Getting product statistics
+[2025-10-20 12:40:14] DEBUG: SQL query executed {"sql":"SELECT COUNT(*) as count FROM product","params":[],"row_count":1}
+[2025-10-20 12:40:14] INFO: Fetching all products
+[2025-10-20 12:40:14] DEBUG: SQL query executed {"sql":"SELECT * FROM product ORDER BY name, art","params":[],"row_count":6}
+[2025-10-20 12:40:14] INFO: Products fetched successfully {"count":6}
+[2025-10-20 12:40:14] INFO: ProductService: Statistics calculated {"total_products":6,"total_value":2200,"total_quantity":10,"average_price":366.67}
+[2025-10-20 12:40:14] INFO: Task 3: Application completed successfully
